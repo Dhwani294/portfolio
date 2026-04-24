@@ -1,0 +1,11 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[remote "origin"]
+	url = https://t:eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3Nzk1ODg4MTYsImlhdCI6MTc3Njk5NjgxNiwiaXNzIjoibG92YWJsZSIsInJlcG8iOiJ3b3Jrc3BhY2VfdUpaSmdxcG1DOFllUkN5TkwzU2YiLCJzY29wZXMiOlsiZ2l0OnJlYWQiXSwic3ViIjoibG92YWJsZS1hcGkifQ.wdypCcRATLukg3tXXWuGa3fpgGwrvbXfMcQLGmbAL6WEMR629mD7IjpPGJstbkHnMNyJemOdrSGMiUKbIpivqg@lovable.code.storage/workspace_uJZJgqpmC8YeRCyNL3Sf.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "master"]
+	remote = origin
+	merge = refs/heads/master
